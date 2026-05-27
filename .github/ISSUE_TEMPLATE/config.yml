@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question about Dyalog APL
+    url: https://forums.dyalog.com
+    about: For questions about Dyalog APL itself rather than this project, please use the Dyalog forums.
+  - name: Commercial support
+    url: https://www.dyalog.com/support.htm
+    about: dyalog-labs projects are not commercially supported. For supported products, contact Dyalog support.
