@@ -10,7 +10,7 @@ We welcome issues and pull requests, but response is best-effort and
 no service levels apply.
 
 For commercially supported software, see the
-[Dyalog organisation](https://github.com/Dyalog) and the
+[Dyalog GitHub organisation](https://github.com/Dyalog) and the main
 [Dyalog website](https://www.dyalog.com).
 
 ## What you will find here
@@ -23,8 +23,7 @@ Projects that are no longer maintained are archived rather than deleted.
 ## Reporting issues
 
 Each repository has its own issue tracker. For questions about Dyalog
-APL itself, please use the channels listed at
-https://www.dyalog.com/forum.htm. For security issues, see
+APL itself, a good place to start is the [Dyalog Documentation](https://docs.dyalog.com). For security issues, see
 [SECURITY.md](https://github.com/dyalog-labs/.github/blob/main/SECURITY.md).
 
 ## Licensing
